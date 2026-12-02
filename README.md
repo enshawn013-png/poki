@@ -1,3 +1,7 @@
+> **YUI — a fork of Poki.** YUI is the same on-phone agent engine (PokiCore) rebranded for use with Muse: display name YUI, bundle ID `com.muse.yui`, App Group `group.com.muse.yui`. Upstream is [JosssphZhou/poki](https://github.com/JosssphZhou/poki) (AGPL-3.0-only); Poki's bear and artwork are not reused. Install path for this fork: Windows Poki Setup, **external** build only, free Apple Account, LocalDevVPN for the 10.7.0.1 loopback. Free signing lasts 7 days; keep Poki Setup open so it renews. The `src/` / `agent/` / `native/bridge/` Poki MCP and Poki Agent code is frozen upstream (security maintenance only) and is not the YUI app path.
+>
+> **YUI — Poki 的分叉。** 同样的手机端 agent 引擎（PokiCore），改名 YUI、对接 Muse：显示名 YUI，包名 `com.muse.yui`。上游是 Poki（AGPL-3.0-only），小熊和美术资源不用。安装只走 Windows Poki Setup 外部版 + 免费 Apple 账号 + LocalDevVPN；免费签名 7 天，记得续签。
+
 <p align="center">
   <a href="https://poki.bot"><img src="docs/images/poki-hero.gif" width="100%" alt="Poki uses your iPhone like you do. An agent that taps, types and swipes on your real iPhone."></a>
 </p>
