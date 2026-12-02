@@ -1,4 +1,6 @@
-# Install or update the Poki iPhone app (for agents)
+# Install or update the YUI iPhone app (for agents)
+
+> YUI is a fork of Poki (upstream: JosssphZhou/poki, AGPL-3.0-only). Install path for this fork: Windows Poki Setup, **external** build only (`YUI-external-unsigned.ipa`), free Apple Account, LocalDevVPN for the 10.7.0.1 loopback. Free signing lasts 7 days; Poki Setup renews while open once ≤2 days remain, or sign in inside YUI so the iPhone renews itself.
 
 Use the agent skill [skills/install-poki/SKILL.md](skills/install-poki/SKILL.md). Read it and choose its first-install or update branch before running a command. First installation uses `node bin/install-iphone.mjs run --json`. Updating an existing app first checks its version, channel and signing identity. It is the backup when the iPhone cannot download an in-app update from GitHub.
 
