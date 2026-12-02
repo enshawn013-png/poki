@@ -162,8 +162,8 @@ runs:
         BUILD="${RELEASE_BUILD:-$GITHUB_RUN_NUMBER}"
         for edition in ${POKI_EDITIONS:-external}; do
           project=Poki
-          ipa=Poki-unsigned.ipa
-          if [ "$edition" = external ]; then project=PokiExternal; ipa=Poki-external-unsigned.ipa; fi
+          ipa=YUI-unsigned.ipa
+          if [ "$edition" = external ]; then project=PokiExternal; ipa=YUI-external-unsigned.ipa; fi
           echo "::group::$edition edition"
           xcodebuild build \
             -project "native/ios-app/$project.xcodeproj" -scheme Poki -configuration Release \
@@ -180,11 +180,11 @@ runs:
             "$edition" "out/signing/$edition"
           echo "::endgroup::"
         done
-        ditto -c -k --keepParent out/signing out/Poki-signing.zip
+        ditto -c -k --keepParent out/signing out/YUI-signing.zip
         (cd out && shasum -a 256 *.ipa | tee SHA256SUMS)
         for ipa in out/*.ipa; do
           unzip -p "$ipa" Payload/Poki.app/Info.plist > build/ipa-Info.plist
           V=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' build/ipa-Info.plist)
           B=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' build/ipa-Info.plist)
-          echo "$ipa: Poki $V ($B)"; test "$V" = "$VERSION" && test "$B" = "$BUILD"
+          echo "$ipa: YUI $V ($B)"; test "$V" = "$VERSION" && test "$B" = "$BUILD"
         done
